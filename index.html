@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Tic Tac Toe Pro</title>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Animated Background -->
+    <div class="background">
+
+        <div class="circle circle1"></div>
+
+        <div class="circle circle2"></div>
+
+    </div>
+
+    <div class="container">
+
+        <!-- Header -->
+
+        <header>
+
+            <h1>
+                <i class="fa-solid fa-gamepad"></i>
+                Tic Tac Toe Pro
+            </h1>
+
+            <button id="themeBtn">
+                <i class="fa-solid fa-moon"></i>
+            </button>
+
+        </header>
+
+        <!-- Game Mode -->
+
+        <section class="mode-card">
+
+            <h2>Choose Game Mode</h2>
+
+            <div class="mode-buttons">
+
+                <button id="pvpBtn" class="active">
+                    <i class="fa-solid fa-users"></i>
+                    Player vs Player
+                </button>
+
+                <button id="aiBtn">
+                    <i class="fa-solid fa-robot"></i>
+                    Player vs Computer
+                </button>
+
+            </div>
+
+        </section>
+
+        <!-- Scoreboard -->
+
+        <section class="score-card">
+
+            <div class="score-box">
+
+                <h3>Player X</h3>
+
+                <p id="scoreX">0</p>
+
+            </div>
+
+            <div class="score-box">
+
+                <h3>Draw</h3>
+
+                <p id="drawScore">0</p>
+
+            </div>
+
+            <div class="score-box">
+
+                <h3>Player O</h3>
+
+                <p id="scoreO">0</p>
+
+            </div>
+
+        </section>
+
+        <!-- Game -->
+
+        <section class="game-card">
+
+            <div class="status">
+
+                Current Turn :
+                <span id="turn">X</span>
+
+            </div>
+
+            <div class="board">
+
+                <div class="cell" data-index="0"></div>
+                <div class="cell" data-index="1"></div>
+                <div class="cell" data-index="2"></div>
+
+                <div class="cell" data-index="3"></div>
+                <div class="cell" data-index="4"></div>
+                <div class="cell" data-index="5"></div>
+
+                <div class="cell" data-index="6"></div>
+                <div class="cell" data-index="7"></div>
+                <div class="cell" data-index="8"></div>
+
+            </div>
+
+        </section>
+
+        <!-- Controls -->
+
+        <section class="controls">
+
+            <button id="restartBtn">
+
+                <i class="fa-solid fa-rotate-right"></i>
+
+                Restart Game
+
+            </button>
+
+            <button id="newGameBtn">
+
+                <i class="fa-solid fa-plus"></i>
+
+                New Game
+
+            </button>
+
+        </section>
+
+        <!-- Winner Popup -->
+
+        <div class="popup hidden" id="popup">
+
+            <div class="popup-content">
+
+                <h2 id="popupTitle">
+                    Player X Wins!
+                </h2>
+
+                <button id="playAgain">
+
+                    Play Again
+
+                </button>
+
+            </div>
+
+        </div>
+        
+
+    </div>
+
+    <footer>
+
+        Made with ❤️ by Divyasai
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
